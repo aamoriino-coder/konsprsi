@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11140f">
+  <title>كونسبريسي — الحكاية كتبدأ بسؤال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="كونسبريسي، الصفحة الرئيسية"><img src="konspirasi_logo_final.png" alt="شعار كونسبريسي"><span>كونسبريسي</span></a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية"><a class="active" href="#home">الرئيسية</a><a href="#rooms">الغرف</a><a href="#stories">الحكايات</a></nav>
+      <div class="top-actions"><button class="icon-btn search-trigger" aria-label="بحث">⌕</button><button class="login-btn" id="loginBtn">دخول للحساب</button><button class="mobile-menu" aria-label="فتح القائمة">☰</button></div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> مجتمع كيكبر كل نهار <span class="eyebrow-line"></span></div>
+          <h1>الحكاية كتبدأ<br>بـ <em>سؤال.</em></h1>
+          <p>مساحة حرة للناس اللي كيبغيو يفهمو أكثر، يتناقشو باحترام، ويشاركو الحكايات ديالهم. بالدارجة، بالعربية، وبكل فضول.</p>
+          <div class="hero-ctas"><a class="button primary" href="#rooms">اكتشف الغرف <span>←</span></a><button class="button ghost" id="startPost">شارك فكرتك <span>＋</span></button></div>
+          <div class="community-proof"><div class="avatar-stack"><i>ي</i><i>م</i><i>س</i><i>ع</i></div><span><b>+2,400</b> عضو كيناقشو اليوم</span><span class="proof-sep"></span><span class="proof-stars">✦ ✦ ✦ ✦ ✦</span></div>
+        </div>
+        <div class="hero-art"><div class="art-ring"></div><img src="konspirasi_logo_final.png" alt="كرة أرضية بخريطة قديمة — شعار كونسبريسي"><div class="art-caption">العالم عامر بالأسرار…<br>والنقاش هو أول الخيط.</div></div>
+        <div class="hero-index">01 <span></span> 04</div>
+      </section>
+
+      <section class="section rooms-section" id="rooms">
+        <div class="section-heading"><div><div class="section-kicker">فين غادي يمشي الفضول ديالك؟</div><h2>دخل <em>للنقاش.</em></h2></div><a href="#all-rooms" class="text-link">شوف جميع الغرف <span>←</span></a></div>
+        <div class="room-grid">
+          <article class="room-card room-map"><div class="room-top"><span class="room-symbol">⌖</span><span class="online"><i></i> 128 كيناقشو</span></div><div class="room-bottom"><span class="room-category">تاريخ · خرائط</span><h3>أسرار التاريخ</h3><p>حكايات من الماضي مازال فيها بزاف ديال الأسئلة.</p><button class="join-room">دخل للغرفة <span>←</span></button></div></article>
+          <article class="room-card room-sky"><div class="room-top"><span class="room-symbol">☾</span><span class="online"><i></i> 86 كيناقشو</span></div><div class="room-bottom"><span class="room-category">فضاء · علوم</span><h3>ما وراء النجوم</h3><p>الكون كبير… والأسئلة ديالنا أكبر.</p><button class="join-room">دخل للغرفة <span>←</span></button></div></article>
+          <article class="room-card room-city"><div class="room-top"><span class="room-symbol">◈</span><span class="online"><i></i> 54 كيناقشو</span></div><div class="room-bottom"><span class="room-category">مجتمع · حكايات</span><h3>حكايات من بلادنا</h3><p>كنسمعو لبعضياتنا وكنشاركو تجاربنا.</p><button class="join-room">دخل للغرفة <span>←</span></button></div></article>
+          <article class="room-card room-signal"><div class="room-top"><span class="room-symbol">⌁</span><span class="online"><i></i> 39 كيناقشو</span></div><div class="room-bottom"><span class="room-category">تقنية · مستقبل</span><h3>العالم الرقمي</h3><p>أفكار، اختراعات، وأسئلة على اللي جاي.</p><button class="join-room">دخل للغرفة <span>←</span></button></div></article>
+        </div>
+      </section>
+
+      <section class="feature-band"><div class="feature-copy"><div class="section-kicker">كل واحد عندو حكاية</div><h2>صوتك جزء<br>من <em>الصورة.</em></h2><p>كتب مقال، هضر فغرفة مباشرة، ولا شارك فيديو. هنا الأفكار كتلاقى، والحوار كيبدا من احترام الاختلاف.</p><button class="button primary" id="shareStory">شارك حكايتك <span>←</span></button></div><div class="feature-image"><img src="BG_antique_poster.jpg" alt="خريطة قديمة وتفاصيل أثرية"><div class="feature-stamp">من<br>المجتمع<br><b>للمجتمع</b></div><span class="feature-caption">ما بين الحقيقة والحكاية… كاين ديما سؤال.</span></div></section>
+
+      <section class="section stories-section" id="stories"><div class="section-heading"><div><div class="section-kicker">آخر ما تدار فالمجتمع</div><h2>حكايات <em>كتستاهل تقرا.</em></h2></div><div class="story-filters"><button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="مقال">مقالات</button><button class="filter" data-filter="نقاش">نقاشات</button></div></div>
+        <div class="stories-grid" id="storyGrid">
+          <article class="story-card" data-kind="مقال"><div class="story-image story-img-one"><span class="tag">مقال</span><span class="image-mark">✳</span></div><div class="story-content"><div class="story-meta">أسرار التاريخ <span>·</span> 8 دقايق قراية</div><h3>جزيرة اختفات من الخريطة… شنو وقع بالضبط؟</h3><p>بين الخرائط القديمة والروايات المتناقضة، قصة جزيرة خلات الباحثين كيقلبو على الحقيقة.</p><div class="story-author"><span class="author-avatar">ن</span><span>نادية الرحماني<small>منذ ساعتين</small></span><span class="story-comments">◌ 24</span><button class="bookmark" aria-label="حفظ المقال">♧</button></div></div></article>
+          <article class="story-card" data-kind="نقاش"><div class="story-image story-img-two"><span class="tag tag-talk">نقاش</span><span class="image-mark">◉</span></div><div class="story-content"><div class="story-meta">علوم وفضاء <span>·</span> نقاش مفتوح</div><h3>واش حنا بوحدنا فهاد الكون؟</h3><p>آلاف الكواكب اكتاشفوها العلماء، ولكن واش شي نهار غادي نلقاو شي حد تما؟</p><div class="story-author"><span class="author-avatar avatar-blue">ع</span><span>عمر بنعلي<small>منذ 4 ساعات</small></span><span class="story-comments">◌ 61</span><button class="bookmark" aria-label="حفظ النقاش">♧</button></div></div></article>
+          <article class="story-card" data-kind="مقال"><div class="story-image story-img-three"><span class="tag">مقال</span><span class="image-mark">⌖</span></div><div class="story-content"><div class="story-meta">حكايات من بلادنا <span>·</span> 5 دقايق قراية</div><h3>المدينة القديمة اللي غمرها البحر</h3><p>على الساحل المغربي، كاينة حكاية كتتورثها الأجيال على مدينة بلعها البحر.</p><div class="story-author"><span class="author-avatar avatar-green">ل</span><span>ليلى الإدريسي<small>البارح</small></span><span class="story-comments">◌ 18</span><button class="bookmark" aria-label="حفظ المقال">♧</button></div></div></article>
+        </div><div class="more-wrap"><button class="button outline" id="moreStories">زيد اكتشف <span>↓</span></button></div>
+      </section>
+
+    </main>
+    <footer><a class="brand footer-brand" href="#home"><img src="konspirasi_logo_final.png" alt=""><span>كونسبريسي</span></a><span class="footer-note">المعرفة كتبدأ ملي كنسولو. <b>✳</b></span><div class="footer-links"><a href="#rooms">الغرف</a><a href="#stories">الحكايات</a></div><span class="copyright">© 2025 كونسبريسي</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="postDialog"><form method="dialog" class="dialog-card" id="postForm"><button class="dialog-close" aria-label="إغلاق">×</button><div class="section-kicker">خلي صوتك يوصل</div><h2>شارك <em>فكرتك.</em></h2><label>عنوان الحكاية<input id="postTitle" required placeholder="شنو السؤال اللي شاغل بالك؟"></label><label>التصنيف<select><option>نقاش</option><option>مقال</option><option>حكاية</option></select></label><label>حكي لينا أكثر<textarea required rows="4" placeholder="بدا من هنا…"></textarea></label><button class="button primary" type="submit">نشر المشاركة <span>←</span></button></form></dialog>
+  <dialog id="loginDialog"><form method="dialog" class="dialog-card"><button class="dialog-close" aria-label="إغلاق">×</button><div class="section-kicker">مرحبا بيك فالمجتمع</div><h2>دخول <em>للحساب.</em></h2><label>البريد الإلكتروني<input type="email" placeholder="name@example.com"></label><label>كلمة المرور<input type="password" placeholder="••••••••"></label><button class="button primary login-submit">دخول <span>←</span></button><p class="dialog-foot">باقي ما عندكش حساب؟ <a href="#">سجّل دابا</a></p></form></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
